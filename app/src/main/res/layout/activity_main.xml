@@ -1,0 +1,72 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_centerInParent="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:padding="16dp">
+
+
+    <TextView
+        android:id="@+id/titleText"
+        android:text="SignBridge"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginTop="155dp"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSpeak"
+        style="@style/Widget.App.ButtonLarge"
+        android:text="🎙️ Speak to Translate"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSaved"
+        style="@style/Widget.App.ButtonLarge"
+        android:text="📚 Saved Phrases"
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnTryAI"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🤖 Try AI Mode"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#6200EE"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Camera Preview for AI Mode -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:layout_marginTop="24dp"
+        android:background="#000000"
+        android:scaleType="fitCenter" />
+
+    <!-- Gesture Output Text -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waiting for gesture..."
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:background="#66000000"
+        android:padding="16dp"
+        android:gravity="center"
+        android:layout_marginTop="12dp" />
+
+
+</LinearLayout>

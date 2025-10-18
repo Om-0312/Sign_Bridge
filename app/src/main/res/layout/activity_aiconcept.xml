@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/txtPhrase"
+        android:textSize="20sp"
+        android:textColor="#333"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="You said: ..." />
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:textSize="18sp"
+        android:textColor="#666"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AI is generating..." />
+
+    <VideoView
+        android:id="@+id/videoDemo"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:text="✨ In future versions, this animation will be generated dynamically by AI based on voice input."
+        android:textSize="16sp"
+        android:textColor="#444"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
